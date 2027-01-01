@@ -51,6 +51,7 @@ objectclass:person
 objectclass:organizationalPerson
 objectclass:inetOrgPerson
 cn: System Administrator
+cn: admin
 sn: Administrator
 givenName: System
 uid: admin
